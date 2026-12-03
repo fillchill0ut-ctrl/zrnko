@@ -820,5 +820,125 @@
     "why": "Kniha je satirou, ne vážnou literaturou."
    }
   ]
+ },
+ {
+  "id": "d-2026-12-03-1",
+  "date": "2026-12-03",
+  "topic": "Jak funguje lednička",
+  "ai": true,
+  "cat": "jak",
+  "title": "Jak funguje lednička?",
+  "sub": "Jednoduchý rozbor chladícího cyklu a jeho součástí",
+  "cards": [
+   {
+    "h": "Jak chladnička ochlazuje",
+    "p": [
+     "Chladnička funguje jako tepelné čerpadlo. Přesouvá teplo z vnitřku do okolního prostoru. K tomu využívá uzavřený okruh s **chladivem**.",
+     "Chladivo se střídavě mění mezi kapalným a plynným stavem. Při odpařování vnitřní částí odebírá teplo z potravin. Tento proces snižuje jejich teplotu.",
+     "Celý cyklus je řízen elektrickým **kompresorem**. Když je potřeba chladit, kompresor spustí celý řetězec událostí. Bez něj by se teplo neodstranilo."
+    ]
+   },
+   {
+    "h": "Komprese a kondenzace",
+    "p": [
+     "Komprese je první krok cyklu. Kompresor stlačuje **chladivo**, čímž zvyšuje jeho tlak i teplotu. Horké, pod tlakem stlačené plynné chladivo proudí do **kondenzátoru**.",
+     "V kondenzátoru se plyn ochlazuje a mění zpět na kapalinu. Přitom uvolňuje teplo do okolního vzduchu, který je často odváděn ventilátorem. Tento odvod tepla je důvod, proč zadní část chladničky bývá teplá.",
+     "Po ochlazení kapalina pokračuje do expanzního ventilu. Tam se tlak opět sníží, což připraví chladivo na další fázi. Bez kondenzace by se teplo neodvedlo ven."
+    ],
+    "an": "Představ si pumpu, která tlačí vodu do horké sprchy – voda se zahřeje, pak proudí do radiátoru, kde se ochladí a vrací zpět."
+   },
+   {
+    "h": "Expanze a odpařování",
+    "p": [
+     "Expanzní ventil funguje jako úzká trubička, která náhle snižuje tlak chladiva. Díky tomu se kapalina rychle rozšíří a začne se odpařovat. Odpařování vyžaduje energii, kterou čerpá z okolního prostoru.",
+     "V **odpařovači** uvnitř chladničky chladivo přechází do plynného stavu a absorbuje teplo z potravin. Tento proces snižuje teplotu vnitřního prostoru. Proto se v chladničce udržuje nízká teplota.",
+     "Po odpaření se plyn vrací k **kompresoru**, kde cyklus začíná znovu. Celý proces probíhá neustále, dokud termostat neřekne, že je dosaženo požadované teploty. To je podobné jako neustálé otáčení kola."
+    ],
+    "an": "Je to jako když otevřeš láhev šampaňského – tlak klesne, bublinky se rychle rozptýlí a chladí okolí."
+   },
+   {
+    "h": "Termostat a řízení cyklu",
+    "p": [
+     "Termostat je senzor, který měří vnitřní teplotu. Když teplota stoupne nad nastavenou hodnotu, pošle signál kompresoru, aby se spustil. Naopak, když je dostatečně chladno, kompresor se vypne.",
+     "Tento jednoduchý on‑off regulátor udržuje stabilní teplotu. Přepínání probíhá v řádech minut, což zabraňuje přetápění. Díky tomu chladnička šetří energii.",
+     "Moderní modely mohou mít digitální termostat a programovatelné režimy. Přesto základní princip zůstává stejný – regulovat výkon kompresoru podle teploty."
+    ],
+    "ln": "Po expanzi a odpařování termostat rozhoduje, kdy je potřeba další kompresní cyklus."
+   },
+   {
+    "h": "Izolace a energetická účinnost",
+    "p": [
+     "Stěny chladničky jsou vyplněny **izolací**, často pěnou z polyuretanové pěny. Izolace brání úniku studeného vzduchu a vnikání teplého vzduchu. Tím se snižuje zátěž na kompresor.",
+     "Těsnění dveří a správné uzavření jsou klíčové. Každé otevření dveří krátce přináší teplý vzduch dovnitř, což zvyšuje spotřebu energie. Proto je dobré nechat dveře zavřené co nejčastěji.",
+     "Energetické štítky ukazují roční spotřebu v kWh. Nižší číslo znamená úsporu peněz i menší dopad na životní prostředí."
+    ],
+    "ln": "Izolace doplňuje práci termostatu, protože méně úniku tepla znamená méně spouštění kompresoru.",
+    "tip": "Největší úsporu získáš tím, že pravidelně odmrazíš mrazák a udržuješ čisté kondenzátorové cívky."
+   },
+   {
+    "h": "Co si zapamatovat",
+    "p": [
+     "Chladnička přenáší teplo z vnitřku ven pomocí cyklu **komprese → kondenzace → expanze → odpařování**. Tento cyklus je řízen **termostatem**.",
+     "Klíčové součásti jsou **kompresor**, **kondenzátor**, **expanzní ventil** a **odpařovač**. Izolace a těsnění minimalizují energetické ztráty.",
+     "Správná údržba, jako je čištění kondenzátoru a odmrazování, prodlužuje životnost a snižuje spotřebu."
+    ],
+    "remember": "Chladnička funguje jako tepelné čerpadlo, které pomocí kompresoru a expanzního ventilu přesouvá teplo ven, a izolace udržuje efektivitu."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Jaký je hlavní úkol kompresoru v chladničce?",
+    "a": [
+     "Ochladit odpařovač",
+     "Stlačit chladivo",
+     "Vypínat termostat",
+     "Čistit kondenzátor"
+    ],
+    "c": 1,
+    "why": "Kompresor stlačuje chladivo, čímž zvyšuje jeho tlak a teplotu."
+   },
+   {
+    "q": "Kde se uvolňuje teplo z chladiva?",
+    "a": [
+     "V odpařovači",
+     "V expanzním ventilu",
+     "V kondenzátoru",
+     "V izolační pěně"
+    ],
+    "c": 2,
+    "why": "Teplo se uvolňuje v kondenzátoru, kde se plyn ochlazuje a mění na kapalinu."
+   },
+   {
+    "q": "Proč je důležité mít dobré těsnění dveří?",
+    "a": [
+     "Zabránit úniku chladiva",
+     "Snížit hlučnost",
+     "Omezit únik studeného vzduchu",
+     "Zrychlit odpařování"
+    ],
+    "c": 2,
+    "why": "Těsnění zabraňuje úniku studeného vzduchu, čímž snižuje energetické ztráty."
+   },
+   {
+    "q": "Co se stane s chladivem v expanzním ventilu?",
+    "a": [
+     "Zvýší se tlak",
+     "Sníží se tlak",
+     "Změní se na vodu",
+     "Zůstane beze změny"
+    ],
+    "c": 1,
+    "why": "Expanzní ventil snižuje tlak chladiva, což umožňuje jeho odpařování."
+   },
+   {
+    "q": "Pravda nebo nepravda: V chladničce se teplo odstraňuje pomocí elektrického odporu, který se zahřívá.",
+    "a": [
+     "Pravda",
+     "Nepravda"
+    ],
+    "c": 1,
+    "why": "Teplo se odstraňuje kompresorem a kondenzátorem, ne elektrickým odporem."
+   }
+  ]
  }
 ]
