@@ -940,5 +940,126 @@
     "why": "Teplo se odstraňuje kompresorem a kondenzátorem, ne elektrickým odporem."
    }
   ]
+ },
+ {
+  "id": "d-2026-12-18-1",
+  "date": "2026-12-18",
+  "topic": "Jak funguje evoluce",
+  "ai": true,
+  "cat": "veda",
+  "title": "Jak funguje evoluce?",
+  "sub": "Jednoduchý průvodce evolučními mechanismy.",
+  "cards": [
+   {
+    "h": "Evoluce v kostce",
+    "p": [
+     "**Evoluce** je proces, při kterém se živé organismy mění během mnoha generací. Změny se projevují v jejich tělesné stavbě, chování nebo vnitřních funkcích a jsou zaznamenány v genetické informaci. Evoluce nevyžaduje žádný záměr, jde o přirozený výsledek interakcí.",
+     "Klíčovým předpokladem jsou **variace** mezi jedinci, které se dědí z rodičů. Dědičnost zajišťuje, že potomci získají část genetického materiálu svých předků. Bez dědičnosti by se žádné výhody nešířily. Variace vznikají hlavně mutacemi a rekombinací.",
+     "Životní prostředí pak určuje, které varianty jsou výhodnější. Jedinci, kteří lépe využívají dostupné zdroje, mají vyšší šanci přežít. To vede k postupnému posunu celého druhu. Evoluce tak funguje jako neustálý filtr."
+    ],
+    "an": "Představ si, že pečeš koláč a pokaždé přidáš trochu jinou ingredienci – jen ty koláče, které chutnají nejlépe, se budou dál prodávat."
+   },
+   {
+    "h": "Přírodní výběr",
+    "p": [
+     "**Přírodní výběr** funguje jako filtr, který upřednostňuje jedince s výhodnými rysy. Ti, kteří jsou lépe přizpůsobeni prostředí, mají vyšší pravděpodobnost přežití. Vyšší přežití vede k vyšší reprodukci a šíření jejich genů. Tento proces se děje v každé populaci.",
+     "Termín **fitness** popisuje, jak dobře jedinec přispívá k další generaci. Fitness není jen rychlost nebo síla, ale zahrnuje i schopnost najít potravu, úkryt nebo partnera. V různých podmínkách se může měnit, co je považováno za „fit“, a výběr se tak neustále přizpůsobuje.",
+     "Známý příklad jsou britské **pepřové módy** (peppered moths) během průmyslové revoluce. V znečištěném prostředí byly tmavé jedince lépe maskovány před predátory, takže jejich počet vzrostl. Když se prostředí opět vyčistilo, výběr se obrátil. Tento příklad ukazuje, jak rychle může výběr reagovat."
+    ],
+    "ln": "Jak se v první kartě ukázalo, variace jsou základem, výběr je jejich filtr.",
+    "tip": "Tip: Darwin pozoroval ičovníky na Galapágách a zaznamenal rozdíly v zobáku."
+   },
+   {
+    "h": "Genetické mutace",
+    "p": [
+     "**Mutace** jsou náhodné změny v DNA, které vznikají při kopírování genetické informace nebo pod vlivem vnějších faktorů. Každá mutace může změnit strukturu proteinu nebo regulaci genů. Většina mutací je neutrální nebo škodlivá, ale občas se objeví výhodná.",
+     "Existují různé typy mutací: náhrady jednoho nukleotidu, vložení nebo delece úseků DNA a větší chromozomální přeskupení. Tyto změny mohou ovlivnit jediný znak nebo celé soubory genů. Například insertace transpozonu může aktivovat nový gen.",
+     "Když se výhodná mutace objeví, může se rychle šířit díky **přírodnímu výběru**. Naopak škodlivé mutace jsou obvykle odstraňovány, protože nositelé mají nižší šanci přežít. Mutace tak poskytují surovinu, ze které evoluce staví."
+    ],
+    "an": "Představ si text, kde se při psaní občas objeví překlep – některé překlepy zůstanou, pokud čtenář nepozná chybu, jiné jsou opraveny."
+   },
+   {
+    "h": "Adaptace a vznik nových druhů",
+    "p": [
+     "**Adaptace** je soubor vlastností, které zvyšují šanci organismu přežít v konkrétním prostředí. Adaptace vznikají postupným hromaděním výhodných mutací, které jsou posíleny výběrem. Jakmile se adaptace rozšíří v populaci, stává se charakteristickým rysem druhu.",
+     "Když se skupiny jedinců izolují, mohou se vyvíjet odlišně – proces se nazývá **speciace**. Izolace může být geografická, behaviorální nebo reprodukční. Postupně se akumulují rozdíly, až se jedinci už navzájem nemohou rozmnožovat.",
+     "Příkladem jsou africké **cichlidové ryby**, které v různých jezerech vyvinuly odlišné tvary čelistí a barvy. Tyto rozdíly jim umožňují využívat různé potravní zdroje a přitahovat specifické partnery. Speciace tak rozšiřuje biodiverzitu."
+    ],
+    "ln": "Mutace poskytují surovinu, z níž se adaptace budují."
+   },
+   {
+    "h": "Evoluce v čase",
+    "p": [
+     "**Fossilní záznam** ukazuje, jak se organismy měnily během milionů let. Vrstva po vrstvě najdeme starší a starší fosilie, které dokumentují vznik i vymírání druhů. Přestože je záznam neúplný, poskytuje silný důkaz pro evoluční změny.",
+     "Rychlost evoluce není vždy stejná. **Gradualismus** předpokládá pomalé a postupné změny, zatímco **punctuated equilibrium** tvrdí, že dlouhá období stability jsou přerušena rychlými změnami. Obě dynamiky jsou pozorovatelné v různých skupinách.",
+     "Moderní genetika doplňuje fosilie: srovnáním **DNA** sekvencí lze odhadnout, kdy se dva druhy oddělily. Například lidé a šimpanzi sdílejí asi 98 % DNA, což naznačuje společného předka před zhruba 6–7 miliony let."
+    ],
+    "tip": "Tip: DNA sekvence ukazují, že lidé a šimpanzi mají společného předka před asi 6–7 miliony let."
+   },
+   {
+    "h": "Jak evoluce udržuje život",
+    "p": [
+     "Evoluce funguje jako neustálý proces, který kombinuje **mutace**, **přírodní výběr**, **adaptaci** a **speciaci**. Díky těmto mechanismům se populace dokážou přizpůsobit měnícím se podmínkám. Žádný jedinec není „hotový“, evoluce pokračuje i po smrti jedince.",
+     "Proto se druhy neustále posouvají, i když změny mohou být na první pohled nepatrné. Malé výhody se po mnoha generacích kumulují a mohou vést k zásadním novinkám. Evoluce tak udržuje životní rozmanitost na Zemi.",
+     "Pro člověka to znamená, že naše zdraví, zemědělství i medicína jsou ovlivněny evolučními procesy. Porozumění evoluci pomáhá předvídat šíření nemocí a vyvíjet odolnější plodiny. Evoluce není jen minulost, ale i nástroj pro budoucnost."
+    ],
+    "remember": "Evoluce je neustálý proces, kde mutace poskytují variaci, výběr ji filtruje a adaptace a speciace vytvářejí nové druhy."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Co je základním předpokladem evoluce?",
+    "a": [
+     "Mutace",
+     "Přímý zásah člověka",
+     "Náhoda",
+     "Vzdělání"
+    ],
+    "c": 0,
+    "why": "Mutace vytvářejí genetickou variaci, na které může výběr působit."
+   },
+   {
+    "q": "Který proces popisuje, jak jedinci s výhodnými rysy mají vyšší šanci přežít?",
+    "a": [
+     "Genetický drift",
+     "Přírodní výběr",
+     "Mutace",
+     "Adaptace"
+    ],
+    "c": 1,
+    "why": "Přírodní výběr upřednostňuje výhodné rysy a zvyšuje jejich četnost."
+   },
+   {
+    "q": "Co je příkladem rychlé změny v důsledku přírodního výběru?",
+    "a": [
+     "Vznik dinosaurů",
+     "Pepřové módy",
+     "Vznik mořských řas",
+     "Vznik hor"
+    ],
+    "c": 1,
+    "why": "Pepřové módy během průmyslové revoluce ukazují rychlou reakci populace na změnu prostředí."
+   },
+   {
+    "q": "Jak se nazývá proces, kdy se izolované populace vyvíjejí odlišně až do neschopnosti křížení?",
+    "a": [
+     "Adaptace",
+     "Speciace",
+     "Mutace",
+     "Evoluce"
+    ],
+    "c": 1,
+    "why": "Speciace je vznik nových druhů díky akumulaci rozdílů v izolovaných populacích."
+   },
+   {
+    "q": "Fossilní záznam ukazuje, že všechny druhy vznikly najednou a nezměnily se.",
+    "a": [
+     "Pravda",
+     "Nepravda"
+    ],
+    "c": 1,
+    "why": "Fosilní záznam dokumentuje postupné změny a vznik nových druhů v čase."
+   }
+  ]
  }
 ]
